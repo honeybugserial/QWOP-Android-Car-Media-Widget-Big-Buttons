@@ -4,7 +4,9 @@ A modified build of [Quoo](https://github.com/ovibobi/quoo), the Android home sc
 
 It was made for a tablet running [LiteDash](https://github.com/IrvingGuerra/litedash) as a car dashboard, but it's a normal Android widget and should work on any home screen that supports them.
 
-![QWOP button sizes and styles](quoo-button-preview.png)
+<p align="center">
+  <img src="quoo-button-preview-v6.png" alt="QWOP with different button sizes and styles" width="700">
+</p>
 
 > This is an unofficial personal build. It isn't made or supported by the Quoo or LiteDash developers.
 
@@ -55,13 +57,27 @@ Based on Quoo **v1.4.1** (commit `321e048`).
 Use **Android 12 or newer**. It installs on Android 7 to 11 too, but only with the one-row layout: no full cover and no size settings.
 
 ```
-adb install -r quoo-custom.apk
+adb install -r quoo-custom-v6.apk
 adb shell cmd notification allow_listener com.quoo.app.custom/com.quoo.app.media.MediaNotificationListener
 ```
 
 The second command gives it notification access, which is how it sees what's playing. You only need it the first time.
 
 Then add the **QWOP** widget, make it taller, and open its widget settings.
+
+### Settings
+
+Layout, button style, and separate sizes for the buttons and text:
+
+<p align="center">
+  <img src="config-01.png" alt="QWOP settings: layout, button style, button sizes and text size" width="800">
+</p>
+
+Scroll down for the theme, background, text and accent colors:
+
+<p align="center">
+  <img src="config-02.png" alt="QWOP settings: theme, background, text color and accent color" width="800">
+</p>
 
 ### Suggested settings for a car
 
@@ -93,7 +109,7 @@ You need JDK 17 or newer and the Android SDK.
 git clone https://github.com/ovibobi/quoo
 cd quoo
 git checkout -b qwop 321e048
-git am /path/to/quoo-button-size.patch
+git am /path/to/quoo-button-size-v6.patch
 ./gradlew testDebugUnitTest assembleDebug
 ```
 
