@@ -130,3 +130,6 @@ Android only installs an update if it's signed with the **same key** as the inst
 - **[LiteDash](https://github.com/IrvingGuerra/litedash)** by Irving Guerra: the design the full cover layout follows, GPL-3.0.
 
 Modified in December 2026. QWOP is released under the same license as Quoo, **GPL-3.0-or-later**. If you share the APK, you also have to make this modified source available.
+
+
+https://github.com/honeybugserial/QWOP-Android-Car-Media-Widget-Big-Buttons
